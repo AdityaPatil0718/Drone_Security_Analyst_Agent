@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ask your video</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ask your video</h1>
+    <div>
+      <button id="download" type="button" disabled>Download JSON</button>
+      <button id="reset" type="button">New chat</button>
+    </div>
+  </header>
+  <main>
+    <section>
+      <label>Choose a video <input id="file" type="file" accept="video/*,.mkv,.avi"></label>
+      <p id="status" role="status"></p>
+      <video id="video" controls></video>
+    </section>
+    <section class="chat">
+      <div id="log" aria-live="polite"></div>
+      <form id="form">
+        <input id="query" placeholder="What happens in the video?" maxlength="2000" autocomplete="off" aria-label="Question" disabled>
+        <button id="send" disabled>Send</button>
+      </form>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

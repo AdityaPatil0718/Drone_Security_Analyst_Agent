@@ -1,0 +1,25 @@
+fastapi
+uvicorn
+python-multipart
+pydantic-settings
+python-dotenv
+sqlalchemy[asyncio]
+asyncpg
+alembic
+psycopg[binary,pool]
+langgraph
+langgraph-checkpoint-postgres
+langchain-core
+langchain-google-genai
+sentence-transformers
+pinecone
+ultralytics
+openvino
+opencv-python
+numpy
+pillow
+
+# tests
+pytest
+httpx
+aiosqlite
